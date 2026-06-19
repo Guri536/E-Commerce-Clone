@@ -1,0 +1,132 @@
+{
+  "1": {
+    "title": "AF1",
+    "desc": "The AF1 isn't just footwear, it's a statement. Bold. Classic. Timeless.  Express yourself with endless colorways and designs, from crisp all-white to head-turning exclusives.",
+    "image": [
+      "AF1_0.png"
+    ],
+    "price": "8500",
+    "name": "Nike",
+    "id": "1"
+  },
+  "2": {
+    "title": "ROG Zephyrus G16",
+    "desc": "The ROG Zephyrus G16 isn't just a gaming laptop, it's a portable powerhouse built to dominate.  Experience lightning-fast performance with cutting-edge processors and next-gen NVIDIA RTX 40-series graphics. Witness breathtaking visuals on a stunning OLED display with unbelievably smooth response times.",
+    "image": [
+      "ROG Zephyrus G16_0.png"
+    ],
+    "price": "149000",
+    "name": "Asus",
+    "id": "2"
+  },
+  "3": {
+    "title": "Valentino Garavani",
+    "desc": "Step into a world of unparalleled luxury and craftsmanship. Valentino Garavani is more than fashion, it's a confidence booster, a conversation starter, and an investment in your most unforgettable self.",
+    "image": [
+      "Valentino Garavani_0.png"
+    ],
+    "price": "242900",
+    "name": "Valentino",
+    "id": "3"
+  },
+  "4": {
+    "title": "SmartSprout Indoor Herb Garden",
+    "desc": "Fresh herbs at your fingertips, year-round. The SmartSprout Indoor Herb Garden utilizes innovative technology to create the perfect environment for growing your favorite herbs. No green thumb required! Enjoy the taste and health benefits of fresh herbs, right in your kitchen.",
+    "image": [
+      "SmartSprout Indoor Herb Garden_0.png"
+    ],
+    "price": "129.95",
+    "name": "SmartSprout",
+    "id": "4"
+  },
+  "5": {
+    "title": "Everest 100L Hiking Backpack",
+    "desc": "Conquer any trail with the Everest 100L Hiking Backpack. This durable and comfortable pack offers ample storage for all your essentials, plus innovative features like a breathable back panel and adjustable suspension system. Hit the road less traveled, prepared for anything.",
+    "image": [
+      "Everest 100L Hiking Backpack_0.png"
+    ],
+    "price": "149.95",
+    "name": "Everest",
+    "id": "5"
+  },
+  "6": {
+    "title": "Wynd Air Purifier",
+    "desc": "Breathe easy with the Wynd Air Purifier. This sleek and powerful device removes dust, allergens, and pollutants from your air, creating a healthier and more comfortable home environment. Enjoy improved sleep, reduced respiratory irritation, and peace of mind.",
+    "image": [
+      "Wynd Air Purifier_0.png"
+    ],
+    "price": "199.99",
+    "name": "Wynd",
+    "id": "6"
+  },
+  "7": {
+    "title": "Arielo Toaster",
+    "desc": "Bring a touch of vintage charm to your kitchen with the Arielo Retro Toaster. This stylish appliance boasts a sleek, rounded design and chrome accents, perfectly complementing any d\u00e9cor. Even toasting becomes an event with the Arielo. ",
+    "image": [
+      "Arielo Toaster_0.png"
+    ],
+    "price": "2479",
+    "name": "Arielo",
+    "id": "7"
+  },
+  "8": {
+    "title": "Nova Pro Wireless Gaming Headset",
+    "desc": "Dominate the competition in crystal-clear audio with the Nova Pro Wireless Gaming Headset. Featuring immersive surround sound, a comfortable design, and low-latency connectivity, this headset provides the ultimate edge for serious gamers. Hear every detail, communicate flawlessly, and experience victory like never before.",
+    "image": [
+      "Nova Pro Wireless Gaming Headset_0.png"
+    ],
+    "price": "3800",
+    "name": "Nova Pro",
+    "id": "8"
+  },
+  "9": {
+    "title": "Artisan Series Handcrafted Mug",
+    "desc": "Indulge in the beauty of everyday moments with the Artisan Series Handcrafted Mug. Each mug is a unique work of art, meticulously crafted by skilled artisans.  Enjoy your morning coffee or tea in style, appreciating the subtle variations and timeless elegance of handcrafted design.",
+    "image": [
+      "Artisan Series Handcrafted Mug_0.png"
+    ],
+    "price": "750",
+    "name": "Artisan Series",
+    "id": "9"
+  },
+  "10": {
+    "title": "Skybag Laptop Bag",
+    "desc": "Conquer your commute and workday in style with a Skybags Laptop Backpack (or Briefcase).  This versatile bag offers secure padding for your laptop, along with spacious compartments to keep your essentials organized.  Skybags backpacks are known for their comfort and durability, featuring ergonomic designs and water-resistant materials to keep your belongings protected.  Choose from a wide range of colors and styles to find the perfect Skybags laptop bag to suit your needs.",
+    "image": [
+      "Skybag Laptop Bag_0.png"
+    ],
+    "price": "10000",
+    "name": "Sanjana",
+    "id": "10"
+  },
+  "11": {
+    "title": "Gucci Marmont",
+    "desc": "Embrace timeless luxury with the Gucci Marmont Matelass\u00c3\u00a9 Leather Shoulder Bag. Crafted from luxuriously soft matelass\u00c3\u00a9 leather, this bag features the iconic GG logo hardware and a softly structured silhouette.  The chain shoulder strap offers versatile carrying options, while the spacious interior keeps your essentials organized.  Available in a variety of colors and sizes, the Gucci Marmont is the perfect blend of elegance and everyday functionality.",
+    "image": [
+      "Gucci Marmont_0.png"
+    ],
+    "price": "211000",
+    "name": "Gucci",
+    "id": "11"
+  },
+  "12": {
+    "title": "Logitech G402 Hyeprion",
+    "desc": "HIGH SPEED TRACKING : Fusion engine delivers one of the highest gaming mouse tracking speeds of up to 500 IPS 8 PROGRAMMABLE BUTTONS : Customise your Logitech wired gaming mouse and enjoy default configuration straight out of the box or set up one-button triggers personal to you and save them to your G402 USB gaming mouse ON-THE-FLY DPI : Shift through up to four DPI settings, from pixel-precise targeting (250 DPI) to lightning-fast manoeuvres (4000 DPI) ADVANCED RESPONSE RATE : They will be communicated to the game at the highest possible speed COMFORTABLE DESIGN : Lightweight materials, rubber grips and low friction feet help ensure that your gaming sessions last as long as you can",
+    "image": [
+      "Logitech G402 Hyeprion_0.png"
+    ],
+    "price": "2345",
+    "name": "Logitech",
+    "id": "12"
+  },
+  "13": {
+    "title": "Eles Marble Top Table",
+    "desc": "Elevate your space with the timeless elegance of a Marble Top Table. The smooth, cool surface of genuine marble adds a touch of sophistication to any room.  This table is available in a variety of shapes and sizes, making it a versatile addition to your living room, dining room, or entryway.  Pair it with a metal base for a modern look, or a wooden base for a more classic aesthetic.  The Marble Top Table is a statement piece that will be admired for years to come.",
+    "image": [
+      "Eles Marble Top Table_0.png"
+    ],
+    "price": "6500",
+    "name": "Eles",
+    "id": "13"
+  }
+}

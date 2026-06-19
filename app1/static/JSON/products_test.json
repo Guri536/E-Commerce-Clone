@@ -1,0 +1,16 @@
+{
+  "1": {
+    "title": "sup1",
+    "desc": "12fasd",
+    "image": ["sup1_0.png"],
+    "price": "3456",
+    "name": "123asd"
+  },
+  "2": {
+    "title": "Test2",
+    "desc": "asdwq",
+    "image": ["Test2_0.png", "Test2_1.png"],
+    "price": "99",
+    "name": "GDmush"
+  }
+}

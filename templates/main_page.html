@@ -1,0 +1,210 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link
+      rel="shortcut icon"
+      href="{%static 'Thriftify/Back_logo.ico'%}"
+      type="image/x-icon"
+    />
+    <meta charset="UTF-8" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+    <link rel="stylesheet" href="{% static 'CSS/main_page.css'%}" />
+    <script src="{% static 'JS/carosel_ani.js'%}"></script>
+    <script src="static/JS/get_main.js"></script>
+
+    <title>Document</title>
+  </head>
+  <body>
+    {% include "nav.html" %}
+
+    <div class="search">
+      <div class="main_logo" id="main_logo">
+        <img
+          src="{% static 'Thriftify/Back_logo.png'%}"
+          alt=""
+          class="main_logo_img"
+          id="main_logo_img"
+        />
+      </div>
+      <div
+        class="main_text"
+        id="tagline_text"
+        style="text-decoration: underline"
+      >
+        Thriftify: Secondhand savings, endless possibilities.
+      </div>
+      <div class="search_bar">
+        <div>
+          <input
+            type="text"
+            name=""
+            id=""
+            placeholder="Search here"
+            style="border-radius: 20px 0 0 20px; padding-left: 20px"
+          />
+        </div>
+        <div>
+          <button class="search_button">Search</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="main_content">
+      <div class="mar" id="mar">
+        <div class="arr left"><div onclick="carousel_ani('right')"><</div></div>
+        <div class="items_container">
+          <div class="item 1" id="item_1">
+            <div class="pic"><img src="" alt="" /></div>
+            <div class="name">Title</div>
+          </div>
+
+          <div class="item 2" id="item_2">
+            <div class="pic"><img src="" alt="" /></div>
+            <div class="name">Title</div>
+          </div>
+
+          <div class="item 3" id="item_3">
+            <div class="pic"><img src="" alt="" /></div>
+            <div class="name">Title</div>
+          </div>
+
+          <div class="item 4" id="item_4" hidden></div>
+        </div>
+        <div class="arr right"><div onclick="carousel_ani('left')">></div></div>
+      </div>
+
+      <div class="floaters" id="floaters">
+        <div class="floaters_floats" id="float 1">
+          <div class="img_floats">
+            <img src="" alt="" class="floater_image" />
+          </div>
+          <div class="text_floats">
+            <div class="floater_text" name="title"></div>
+            <br />
+            <div style="font-size: 12px; color: #333333" name="desc"></div>
+
+            <div class="floater_text_right" name="price"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    {% include "footer.html" %}
+  </body>
+  <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+
+  <script>
+    let titles = [
+      "Thriftify: Great deals, second-hand steals.",
+      "Shop smarter, live better.",
+      "Give pre-loved items a new life.",
+      "Your hunt for unique treasures ends here.",
+      "Sustainable shopping for savvy buyers.",
+    ];
+    var currentIndex = 0;
+    let aSpan = document.getElementById("tagline_text");
+
+    setInterval(() => {
+      currentIndex = Math.floor(Math.random() * titles.length);
+      aSpan.innerHTML = titles[currentIndex];
+    }, 3000);
+
+    function logout() {
+      var v1 = document.getElementById("nav_acc_select_id").value;
+      if (v1 == "logout") {
+        open("logout", "_self");
+      }
+    }
+    async function get_j(no) {
+      return await get(no);
+    }
+    function proc_data(data) {
+      // console.log(data);
+      const items = Object.keys(data).length;
+      const sub_first = document.getElementById("float 1");
+      const floater_class = document.getElementById("floaters");
+      const mar_class = document.getElementById("mar1");
+      var no_of_items_on_display = items;
+      for (let i = 2; i < no_of_items_on_display + 1; i++) {
+        var clone = sub_first.cloneNode(true);
+        clone.id = "float " + String(i);
+        floater_class.append(clone);
+      }
+
+      // MATRIX OF ITEMS
+      for (let i = 1; i < no_of_items_on_display + 1; i++) {
+        var floater = document.getElementById("float " + String(i));
+        floater.querySelector("img").src =
+          "/static/products/" + data[i]["name"] + "/" + data[i]["image"][0];
+        floater.querySelector("div[name='title']").innerHTML = data[i]["title"];
+        floater.querySelector("div[name='desc']").innerHTML =
+          data[i]["desc"].slice(0, 20) + "...";
+        floater.querySelector("div[name='price']").innerHTML =
+          "₹" + data[i]["price"];
+        floater.onclick = ()=>{prd_click(data[i]["id"])};
+      }
+    }
+    async function push_car_data(data) {
+      return await set_data(data);
+    }
+    function carosel_fun(data) {
+      // CAROUSEL OF ITEMS
+      // console.log("main",data);
+      const left = document.getElementById("item_1");
+      const center = document.getElementById("item_2");
+      const right = document.getElementById("item_3");
+      const test = { 1: "red", 2: "green", 3: "blue", 4: "yellow", 5: "Black" };
+      const item_list = [left, center, right];
+      for (var i of item_list) {
+        // console.log(data[Object.keys(data)[item_list.indexOf(i)]]["id"]);
+        i.querySelector("img").src =
+          "/static/products/" +
+          data[Object.keys(data)[item_list.indexOf(i)]]["name"] +
+          "/" +
+          data[Object.keys(data)[item_list.indexOf(i)]]["image"][0];
+        i.querySelector(".name").innerHTML =
+          data[Object.keys(data)[item_list.indexOf(i)]]["title"];
+      }
+      
+      for (let i = 1; i<4; i++)
+      {
+        var item = document.getElementById("item_" + String(i));
+        console.log(data[i]['id']);
+        // item.style.backgroundColor='red';
+        item.onclick = ()=>{prd_click(data[i]["id"])};
+      }
+
+      push_car_data(data);
+    }
+
+    get_j(8).then((data) => {
+      proc_data(data);
+    });
+
+    get_j(6).then((data) => {
+      carosel_fun(data);
+    });
+
+    function prd_click(id) {
+      window.location.assign("{%url 'product'%}?id=" + id);
+    }
+  </script>
+</html>

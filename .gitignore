@@ -1,0 +1,44 @@
+# === Python Caches & Compiled Files ===
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# === Virtual Environments ===
+.venv/
+venv/
+env/
+ENV/
+pyenv/
+
+# === Django Specifics ===
+*.log
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# === Media & Static Uploads ===
+# (Ignore user uploads but keep static development assets if tracked)
+media/
+staticfiles/
+
+# === Environment Variables & Secrets ===
+.env
+*.env
+.secret
+secrets.json
+
+# === VS Code Settings ===
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# === Testing & Coverage ===
+htmlcov/
+.toast/
+.coverage
+.coverage.*
+.pytest_cache/

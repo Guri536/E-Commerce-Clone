@@ -1,0 +1,152 @@
+{%load static%}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'CSS/main_page.css'%}">
+    <title>Document</title>
+    <style>
+    body{
+        position: relative;
+        overflow-x: hidden;
+    }
+    
+    @keyframes back_ani
+    {
+        0%{rotate: 0deg;}
+        100%{rotate: 360deg;}
+    }
+    
+    .login_cr
+    {
+        display: grid;
+        grid-template-columns: auto auto;
+    }
+    
+    .submit_bt{
+        font-size: 20px;
+        margin-top: 10px;
+        text-align: center;
+        border: 0;
+        border-radius: 5px;
+    }
+    
+    .login_cr input{
+        justify-content: right;
+        border: 0;
+        margin-left: 10%;
+    }
+    
+    .email
+    {
+        margin-top: 20px;
+        margin-left: 10px;
+        text-align: left;
+    }
+    
+    .pass
+    {
+        margin-top: 20px;
+        margin-left: 10px;
+    
+    }
+    
+    .email input,.pass input
+    {
+        border-radius: 5px;
+    }
+    
+    .login_text
+    {
+        margin-left: auto;
+        margin-right: auto;
+        text-align: center;
+        width: 75%;
+        font-size: 30px;
+        color: #343434;
+    }
+    
+    .main {
+        background-image: linear-gradient(-45deg, #99999920, #ffffff30, #99999920);
+        border: 3px #ffffff20 solid;
+        border-style: groove;
+        height: max-content;
+        width: max-content;
+        padding: 30px 4%;
+        /* padding: 30px; */
+        border-radius: 30px;
+        
+        margin: 10% auto 6% auto;
+        /* margin-top: 100px; */
+        transform: translateY(30%);
+        position: relative;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+    /* footer{
+        margin-top: 10%;
+        transform: translateY(30%);
+
+    } */
+    .submit_bt button:hover
+    {
+        box-shadow: 0px 0px 10px 2px rgba(142, 142, 236, 0.612);
+    }
+    .sign_up_text
+    {
+        text-align: center;
+        transform: translateY(10px);
+    }
+    .nav_logo
+    {
+        position: relative;
+        margin: 10px auto;
+        text-align: center;
+    }
+    .nav
+    {
+        margin-top: -10%;
+    }
+    footer{
+    margin-top: 15%;
+}
+    </style>
+</head>
+<body style="height: max-content;">
+    <div class="nav">
+        <nav>
+          <div class="nav_logo">
+            <img src="{% static 'Thriftify/Name.png'%}" alt="" class="nav_logo">
+          </div>
+        </nav>
+      </div>
+      <div class="main">
+        <div class="login_text">
+            Sign Up
+            <hr>
+        </div>
+        <form action="" method="POST">
+            {% csrf_token %}
+        <div class="login_cr">
+            <div class="email">Username</div>
+            <div class="email"><input type="text" name="Username" id="" placeholder="Username here"></div>
+            <div class="email">Email</div>
+            <div class="email"><input type="email" name="email" id="" placeholder="Email here"></div>
+            <div class="pass">Password</div>
+            <div class="pass"><input type="password" name="pass" id="pass" placeholder="Password here" minlength="8"></div>
+            <div class="pass">Re-Enter Password</div>
+            <div class="pass"><input type="password" name="pass2" id="pass2" placeholder="Password here"></div>
+        </div>
+        <div class="sign_up_text">
+            Already have an account? <a href="login">Login</a>
+        </div>
+        <div class="submit_bt">
+            <button class="submit_bt">Sign up</button>
+        </div>
+    </form>
+    </div>
+
+{% include 'footer.html'%}
+</body>
+
+</html>
